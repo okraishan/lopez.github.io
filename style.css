@@ -1,0 +1,102 @@
+/* Root: = CSS Variables */
+:root {
+    main-color: #454545;
+}
+
+/* MAIN STYLE */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+
+}
+
+img {
+
+}
+
+h1, h2, h3, h4 {
+
+}
+
+p {
+
+}
+
+/* HEADER */
+header {
+
+}
+
+header nav {
+
+}
+
+header nav li a {
+
+}
+
+/* WEBPAGE SECTIONS */
+/* HERO */
+.hero {
+
+}
+
+.skills {
+
+}
+
+.contact {
+
+}
+
+/* FOOTER */
+footer {
+
+}
+
+/* CSS ANIMATIONS */
+@keyframes FadeInLeft {
+
+}
+
+@keyframes FadeInLeft {
+    
+}
+
+@keyframes FadeInLeft {
+    
+}
+
+@-webkit-keyframes slide-right {
+  0% {
+    -webkit-transform: translateX(0);
+            transform: translateX(0);
+  }
+  100% {
+    -webkit-transform: translateX(100px);
+            transform: translateX(100px);
+  }
+}
+@keyframes slide-right {
+  0% {
+    -webkit-transform: translateX(0);
+            transform: translateX(0);
+  }
+  100% {
+    -webkit-transform: translateX(100px);
+            transform: translateX(100px);
+  }
+}
+
+/* MEDIA QUIRES */
+@media (max-width: 768px) {
+
+}
+
+@media (max-width: 460px) {
+    
+}
